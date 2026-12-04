@@ -1,16 +1,16 @@
 """
-🎨 TEMA VISUAL DEL DASHBOARD
+TEMA VISUAL DEL DASHBOARD
 ============================
-Este es el ÚNICO archivo que necesitas editar para cambiar cómo se ve la app.
+Este es el UNICO archivo que necesitas editar para cambiar como se ve la app.
 
 Reglas:
-  1. Cambia solo lo que está a la DERECHA del signo "=".
+  1. Cambia solo lo que esta a la DERECHA del signo "=".
   2. Los colores van entre comillas y en formato hexadecimal: "#1d4ed8".
      Busca colores en: https://htmlcolorcodes.com/es/
-  3. No borres ningún nombre de la izquierda (la app los necesita).
-  4. Guarda el archivo (Ctrl + S) y recarga la página del dashboard.
+  3. No borres ningun nombre de la izquierda (la app los necesita).
+  4. Guarda el archivo (Ctrl + S) y recarga la pagina del dashboard.
 
-Si algo se daña, vuelve a copiar este archivo desde GitHub.
+Si algo se dana, vuelve a copiar este archivo desde GitHub.
 """
 
 # ---------------------------------------------------------------------------
