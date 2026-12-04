@@ -26,70 +26,66 @@ PIE_DE_PAGINA = "Análisis de Bases de datos · Streamlit + pandas + Plotly"
 # ---------------------------------------------------------------------------
 # 2. TIPOGRAFÍA
 # ---------------------------------------------------------------------------
-# Nombre de una fuente de Google Fonts
-FUENTE = "Candara"
+FUENTE = "Lato"
 TAMANO_TEXTO_GRAFICOS = 13  # tamaño de letra dentro de los gráficos
 
 # ---------------------------------------------------------------------------
 # 3. COLORES GENERALES
 # ---------------------------------------------------------------------------
-# Tema oscuro
 MODO_OSCURO = True
 
-COLOR_FONDO = "#111815"             # fondo verde oscuro casi negro
-COLOR_TARJETAS = "#1B2620"          # tarjetas y barra lateral
-COLOR_BORDES = "#35483B"            # bordes verde grisáceo
-COLOR_TEXTO = "#E8F0E9"             # texto claro
+COLOR_FONDO = "#17121F"             # fondo oscuro con matiz lila
+COLOR_TARJETAS = "#251B30"          # tarjetas y barra lateral
+COLOR_BORDES = "#493357"            # bordes lila oscuro
+COLOR_TEXTO = "#F3EAF8"             # texto claro
 COLOR_TITULOS = "#FFFFFF"           # títulos blancos
-COLOR_TEXTO_SECUNDARIO = "#A8B9AA"  # textos secundarios
-COLOR_PRINCIPAL = "#16834A"         # verde navideño
+COLOR_TEXTO_SECUNDARIO = "#BBAAC9"  # textos secundarios
+COLOR_PRINCIPAL = "#D946EF"         # magenta intenso
 
 # ---------------------------------------------------------------------------
 # 4. ENCABEZADO (el banner grande de arriba)
 # ---------------------------------------------------------------------------
-# Degradado navideño: verde bosque → verde intenso → rojo carmesí
-ENCABEZADO_COLOR_1 = "#0B3925"
-ENCABEZADO_COLOR_2 = "#126B3D"
-ENCABEZADO_COLOR_3 = "#8B1E32"
+ENCABEZADO_COLOR_1 = "#542078"
+ENCABEZADO_COLOR_2 = "#9227A8"
+ENCABEZADO_COLOR_3 = "#E12B91"
 ENCABEZADO_COLOR_TEXTO = "#FFFFFF"
 
 # ---------------------------------------------------------------------------
 # 5. FORMA
 # ---------------------------------------------------------------------------
-REDONDEO = 16
+REDONDEO = 18
 SOMBRAS = True
 
 # ---------------------------------------------------------------------------
 # 6. COLORES DE LOS GRÁFICOS
 # ---------------------------------------------------------------------------
-# Ocho colores diferenciados para las categorías
 PALETA = [
-    "#16834A",  # Verde navideño
-    "#C62845",  # Rojo carmesí
-    "#D4A72C",  # Dorado
-    "#3686C8",  # Azul
-    "#A16BC1",  # Violeta
-    "#E58A45",  # Naranja
-    "#42B8B0",  # Turquesa
-    "#D6DCE0"   # Gris plata
+    "#D946EF",  # Magenta
+    "#9B5DE5",  # Lila intenso
+    "#F72585",  # Rosa fucsia
+    "#7B2CBF",  # Violeta
+    "#FF9F1C",  # Naranja
+    "#4CC9F0",  # Azul turquesa
+    "#80ED99",  # Verde claro
+    "#F4D35E"   # Amarillo dorado
 ]
 
 # Escala para valores de menor a mayor
 SECUENCIAL = [
-    "#D5F5DF",
-    "#A5E6B8",
-    "#72D394",
-    "#43B875",
-    "#16834A",
-    "#0D6337",
-    "#083D25"
+    "#F5D0FE",
+    "#E9A8F5",
+    "#DC82EB",
+    "#D05AE0",
+    "#C026D3",
+    "#9227A8",
+    "#581C6B"
 ]
 
 # Escala para correlaciones: negativo → cero → positivo
 DIVERGENTE = [
-    "#A51D36",
-    "#E58A9A",
-    "#343C38",
-    "#85C9A0",
-    "#16834A"
+    "#BE123C",
+    "#F9A8D4",
+    "#3B3045",
+    "#C4B5FD",
+    "#7C3AED"
 ]
